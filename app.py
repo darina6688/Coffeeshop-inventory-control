@@ -92,21 +92,21 @@ def seed_demo_transactions(conn):
         date = (now - timedelta(days=i)).replace(hour=10, minute=0, second=0).isoformat()
 
         # Расход
-        milk_qty = float(random.choice([2.0, 3.0, 4.0]))
-        coffee_qty = float(random.choice([1.0, 2.0]))
+        milk_qty = float(random.choice([6.0, 7.0, 8.0, 9.0]))
+        coffee_qty = float(random.choice([0.0, 1.0, 2.0]))
 
         conn.execute("INSERT INTO transactions (item_id, type, quantity, note, date) VALUES (?,?,?,?,?)",
                      (milk_id, 'out', milk_qty, 'Демо расход', date))
         conn.execute("INSERT INTO transactions (item_id, type, quantity, note, date) VALUES (?,?,?,?,?)",
                      (coffee_id, 'out', coffee_qty, 'Демо расход', date))
 
-        # Поставки (каждые 3-4 дня)
-        if i % 4 == 0:
+        # Поставки (молоко - через день, кофе - через 5-7 дней)
+        if i % 2 == 0:
             conn.execute("INSERT INTO transactions (item_id, type, quantity, note, date) VALUES (?,?,?,?,?)",
                          (milk_id, 'in', 12.0, 'Демо поставка', date))
         if i % 5 == 0:
             conn.execute("INSERT INTO transactions (item_id, type, quantity, note, date) VALUES (?,?,?,?,?)",
-                         (coffee_id, 'in', 5.0, 'Демо поставка', date))
+                         (coffee_id, 'in', 3.0, 'Демо поставка', date))
     conn.commit()
 
 
@@ -307,8 +307,8 @@ if menu == "📊 Дашборд":
 
     if df_tx.empty:
         st.info("Пока нет операций по молоку и кофе за выбранный период."
-               "Зафиксируй расход или поставку в разделе «➕ Приход / Расход» — график появится. 
-               ИЛИ: ")
+               "Зафиксируй расход или поставку в разделе «➕ Приход / Расход» — график появится." 
+               "ИЛИ: ")
         
         # Кнопка для генерации демо-данных
         if st.button("🎲 Загрузить демо-данные для просмотра"):
