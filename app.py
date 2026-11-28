@@ -249,7 +249,15 @@ if menu == "📊 Дашборд":
     alerts = df[df["status"].isin(["🔴 Критично", "🟡 Пора заказывать"])].copy()
     if not alerts.empty:
         st.subheader("⚠️ Требуют внимания")
-        alerts = alerts.sort_values("current_stock")
+        
+        # Добавляем приоритет статуса для сортировки
+        status_priority = {"🔴 Критично": 0, "🟡 Пора заказывать": 1}
+        alerts["priority"] = alerts["status"].map(status_priority)
+        
+        # Сортируем: сначала критичные (priority=0), потом желтые (priority=1)
+        # Внутри каждого статуса — по возрастанию остатка (самые проблемные сверху)
+        alerts = alerts.sort_values(["priority", "current_stock"], ascending=[True, True])
+        
         for _, row in alerts.iterrows():
             msg = (
                 f"**{row['name']}** — осталось "
