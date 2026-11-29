@@ -1,3 +1,7 @@
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://coffeeshop-inventory-control.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 # ☕ Coffee Stock Manager
 
 An interactive web application for coffee shop inventory management with automated alerts and consumption analytics.
@@ -99,7 +103,7 @@ Data Analyst with 5+ years of experience in scientific, logistics, client, and c
 MIT License  
 
 ---
-**Screenshorts** 
+**Screenshots** 
 
 <img width="900" height="2000" alt="dash" src="https://github.com/user-attachments/assets/09187f72-84f3-4e7c-9eef-95e6fbe62504" />
 <img width="900" height="800" alt="inventory" src="https://github.com/user-attachments/assets/56125cb3-97ae-4351-b6b0-9fd293166fc7" />
