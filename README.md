@@ -2,7 +2,7 @@
 ![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-# ☕ Coffee Stock Manager
+## ☕ Coffee Stock Manager
 
 An interactive web application for coffee shop inventory management with automated alerts and consumption analytics.
 
@@ -10,7 +10,7 @@ An interactive web application for coffee shop inventory management with automat
 
 ---
 
-## 🎯 Business Problem
+### 🎯 Business Problem
 
 In a coffee shop, staff spends significant time manually checking inventory levels. Critical items (coffee beans, milk, cups) often run out unexpectedly because:
 - There's no centralized system to track stock levels
@@ -21,7 +21,7 @@ In a coffee shop, staff spends significant time manually checking inventory leve
 
 ---
 
-## 💡 Solution
+### 💡 Solution
 
 A lightweight web application that:
 - Tracks inventory levels for all products and supplies
@@ -33,9 +33,9 @@ A lightweight web application that:
 
 ---
 
-## ✨ Features
+### ✨ Features
 
-### 📊 Dashboard
+#### 📊 Dashboard
 - **KPI metrics:** Total items, out-of-stock, critical, reorder needed
 - **Out-of-stock alerts:** Prominent red block showing items that need immediate attention
 - **Color-coded status system:**
@@ -45,16 +45,16 @@ A lightweight web application that:
 - **Consumption chart:** 7/14/30/60-day trends for milk and coffee (most frequently ordered items), showing both consumption and deliveries
 - **Days remaining forecast:** How long current stock will last at current consumption rate
 
-### 📦 Inventory View
+#### 📦 Inventory View
 - Filterable table by category (Products / Supplies)
 - Option to show only items requiring attention
 
-### ➕ Transactions
+#### ➕ Transactions
 - Tabbed interface for recording deliveries and consumption
 - Real-time stock updates with immediate threshold warnings
 - Full transaction history with timestamps and comments
 
-### ⚙️ Settings
+#### ⚙️ Settings
 - Add, edit, or remove items
 - Configure minimum thresholds per item
 - Flexible units (kg, liters, pieces, packs)
@@ -62,7 +62,7 @@ A lightweight web application that:
 
 ---
 
-## 🛠 Tech Stack
+### 🛠 Tech Stack
 
 | Component | Technology |
 |-----------|-----------|
@@ -74,7 +74,7 @@ A lightweight web application that:
 
 ---
 
-## 🚀 How to Run Locally
+### 🚀 How to Run Locally
 
 ```bash
 # Clone the repository
@@ -92,10 +92,10 @@ The app will open at http://localhost:8501.
 
 ---
 
-## Author  
+### Author  
 **Darina Gazizova**  
 Data Analyst with 5+ years of experience in scientific, logistics, client, and commercial analytics.  
-📧 darina-geo@yandex.ru   
+📧 darina.geo88@gmail.com  
 💬 Telegram: _@darina_geo_  
 
 **📄 License**    
